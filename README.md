@@ -4,10 +4,10 @@ Pacotes **opcionais** que o programa The Writing Room baixa somente quando a aut
 
 Este repositório contém apenas esses pacotes e os avisos de licença deles. O código do The Writing Room não faz parte daqui.
 
-| Pacote | Release | Conteúdo | Licenças |
+| Pacote | Pasta | Conteúdo | Licenças |
 |---|---|---|---|
-| `twr-languagetool-6.8-win-x64.zip`, `twr-languagetool-6.8-linux-x64.zip` | `languagetool-6.8` | LanguageTool 6.8 (só português), runtime Java OpenJDK 25 (via jdk4py) e um pequeno adaptador | LanguageTool: LGPL 2.1 ou posterior · OpenJDK: GPLv2 com Classpath Exception |
-| `twr-wikcionario-pt.zip` | `wikcionario-2026-12-01` | Verbetes em português do Wikcionário (dump de 2026-12-01), extraídos com o Wiktextract | Dados: CC BY-SA 4.0 (colaboradores do Wikcionário) · Wiktextract: MIT |
+| `twr-languagetool-6.8-win-x64.zip`, `twr-languagetool-6.8-linux-x64.zip` | `languagetool-6.8/` | LanguageTool 6.8 (só português), runtime Java OpenJDK 25 (via jdk4py) e um pequeno adaptador | LanguageTool: LGPL 2.1 ou posterior · OpenJDK: GPLv2 com Classpath Exception |
+| `twr-wikcionario-pt.zip` | `wikcionario-2026-12-01/` | Verbetes em português do Wikcionário (dump de 2026-12-01), extraídos com o Wiktextract | Dados: CC BY-SA 4.0 (colaboradores do Wikcionário) · Wiktextract: MIT |
 
 ## Código-fonte dos componentes de terceiros
 
